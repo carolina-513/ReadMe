@@ -1,4 +1,4 @@
-# Hi, I'm Hans 👋
+# Hi, I'm Rhazel 👋
 
 ### AI & Full Stack Engineer | LLM Evaluation | Backend Systems
 
