@@ -49,6 +49,6 @@ I care about **clear requirements, testable outputs, reproducible experiments, a
 
 ## 📫 Connect
 
-- GitHub: [[@carolina-513][(https://github.com/carolina-513)]
+- GitHub: [@carolina-513][(https://github.com/carolina-513)]
 - LinkedIn: _Add your LinkedIn profile URL_
 - Portfolio: _Add your portfolio URL, if available_
