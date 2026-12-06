@@ -1,4 +1,4 @@
-# Hi, I'm Rhazel 👋
+# Hi, I'm Carolina 👋
 
 ### AI & Full Stack Engineer | LLM Evaluation | Backend Systems
 
